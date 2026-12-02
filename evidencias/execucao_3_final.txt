@@ -1,0 +1,64 @@
+test_ct001_objeto_presente_e_exibido_como_presente (test_aceitacao.TestAceitacao.test_ct001_objeto_presente_e_exibido_como_presente) ... ok
+test_ct002_quatro_objetos_presentes_ao_mesmo_tempo (test_aceitacao.TestAceitacao.test_ct002_quatro_objetos_presentes_ao_mesmo_tempo) ... ok
+test_ct003_oclusao_dentro_da_tolerancia_nao_gera_remocao (test_aceitacao.TestAceitacao.test_ct003_oclusao_dentro_da_tolerancia_nao_gera_remocao) ... ok
+test_ct004_ausencia_acima_da_tolerancia_gera_evento_com_objeto_e_instante (test_aceitacao.TestAceitacao.test_ct004_ausencia_acima_da_tolerancia_gera_evento_com_objeto_e_instante) ... ok
+test_ct005_tolerancia_ajustada_em_execucao_muda_o_resultado (test_aceitacao.TestAceitacao.test_ct005_tolerancia_ajustada_em_execucao_muda_o_resultado) ... ok
+test_ct006_quinto_objeto_e_rejeitado (test_aceitacao.TestAceitacao.test_ct006_quinto_objeto_e_rejeitado) ... ok
+test_ct007_retorno_do_objeto_gera_evento_de_retorno (test_aceitacao.TestAceitacao.test_ct007_retorno_do_objeto_gera_evento_de_retorno) ... ok
+test_ct008_metrica_de_falsos_alertas_aplica_o_limite_de_5_por_cento (test_aceitacao.TestAceitacao.test_ct008_metrica_de_falsos_alertas_aplica_o_limite_de_5_por_cento) ... ok
+test_ct011_tolerancia_zero_ou_negativa_e_rejeitada (test_aceitacao.TestAceitacao.test_ct011_tolerancia_zero_ou_negativa_e_rejeitada) ... ok
+test_ct012_id_duplicado_ou_vazio_e_rejeitado (test_aceitacao.TestAceitacao.test_ct012_id_duplicado_ou_vazio_e_rejeitado) ... ok
+test_ct013_deteccao_com_instante_futuro_e_rejeitada (test_aceitacao.TestAceitacao.test_ct013_deteccao_com_instante_futuro_e_rejeitada) ... ok
+test_caixa_fora_do_quadro_e_descartada_e_registrada (test_conversor.TestConversor.test_caixa_fora_do_quadro_e_descartada_e_registrada) ... ok
+test_caixa_valida_vira_deteccao_normalizada (test_conversor.TestConversor.test_caixa_valida_vira_deteccao_normalizada) ... ok
+test_coordenada_nao_numerica_e_descartada (test_conversor.TestConversor.test_coordenada_nao_numerica_e_descartada) ... ok
+test_dimensoes_de_quadro_invalidas_sao_descartadas (test_conversor.TestConversor.test_dimensoes_de_quadro_invalidas_sao_descartadas) ... ok
+test_ajuste_de_tolerancia_vale_para_todos_os_objetos (test_dominio.TestGerenciadorObjetos.test_ajuste_de_tolerancia_vale_para_todos_os_objetos) ... ok
+test_deteccao_fora_do_limiar_nao_associa (test_dominio.TestGerenciadorObjetos.test_deteccao_fora_do_limiar_nao_associa) ... ok
+test_id_repetido_e_rejeitado (test_dominio.TestGerenciadorObjetos.test_id_repetido_e_rejeitado) ... ok
+test_limite_de_quatro_objetos (test_dominio.TestGerenciadorObjetos.test_limite_de_quatro_objetos) ... ok
+test_remocao_e_retorno_chegam_ao_repositorio_na_ordem (test_dominio.TestGerenciadorObjetos.test_remocao_e_retorno_chegam_ao_repositorio_na_ordem) ... ok
+test_ausencia_alem_da_tolerancia_gera_evento_de_remocao (test_dominio.TestObjetoMonitorado.test_ausencia_alem_da_tolerancia_gera_evento_de_remocao) ... ok
+test_ausencia_dentro_da_tolerancia_nao_gera_remocao (test_dominio.TestObjetoMonitorado.test_ausencia_dentro_da_tolerancia_nao_gera_remocao) ... ok
+test_dados_invalidos_sao_rejeitados (test_dominio.TestObjetoMonitorado.test_dados_invalidos_sao_rejeitados) ... ok
+test_presenca_apos_remocao_gera_evento_de_retorno (test_dominio.TestObjetoMonitorado.test_presenca_apos_remocao_gera_evento_de_retorno) ... ok
+test_remocao_so_e_confirmada_uma_vez (test_dominio.TestObjetoMonitorado.test_remocao_so_e_confirmada_uma_vez) ... ok
+test_tolerancia_pode_ser_ajustada_em_execucao (test_dominio.TestObjetoMonitorado.test_tolerancia_pode_ser_ajustada_em_execucao) ... ok
+test_item_incompleto_e_descartado_e_os_demais_sao_carregados (test_falhas.TestCadastroMalformado.test_item_incompleto_e_descartado_e_os_demais_sao_carregados) ... ok
+test_json_truncado_gera_erro_claro (test_falhas.TestCadastroMalformado.test_json_truncado_gera_erro_claro) ... ok
+test_deteccao_fora_da_tela_e_rejeitada (test_falhas.TestDadoForaDaFaixa.test_deteccao_fora_da_tela_e_rejeitada) ... ok
+test_posicao_de_referencia_fora_da_tela_e_rejeitada_no_cadastro (test_falhas.TestDadoForaDaFaixa.test_posicao_de_referencia_fora_da_tela_e_rejeitada_no_cadastro) ... ok
+test_camera_nao_volta_erro_final_e_comunicado (test_falhas.TestPerdaDeConexao.test_camera_nao_volta_erro_final_e_comunicado) ... Camera desconectada. Tentando reconectar (1/2)...
+Reconexao 1 falhou: camera ausente
+Camera desconectada. Tentando reconectar (2/2)...
+Reconexao 2 falhou: camera ausente
+ok
+test_camera_volta_o_sistema_reconecta_e_avisa (test_falhas.TestPerdaDeConexao.test_camera_volta_o_sistema_reconecta_e_avisa) ... Camera desconectada. Tentando reconectar (1/2)...
+Camera desconectada. Tentando reconectar (1/2)...
+Reconexao 1 falhou: camera ausente
+Camera desconectada. Tentando reconectar (2/2)...
+Reconexao 2 falhou: camera ausente
+ok
+test_linha_truncada_por_queda_de_energia_e_ignorada (test_falhas.TestReinicio.test_linha_truncada_por_queda_de_energia_e_ignorada) ... ok
+test_reabrir_o_arquivo_nao_duplica_nem_perde_eventos (test_falhas.TestReinicio.test_reabrir_o_arquivo_nao_duplica_nem_perde_eventos) ... ok
+test_csv_sobrevive_a_reabertura_do_arquivo (test_persistencia_e_integracao.TestContratoRepositorio.test_csv_sobrevive_a_reabertura_do_arquivo) ... ok
+test_realizacoes_implementam_a_interface_do_dominio (test_persistencia_e_integracao.TestContratoRepositorio.test_realizacoes_implementam_a_interface_do_dominio) ... ok
+test_registrar_e_listar_preservam_ordem_e_tipo (test_persistencia_e_integracao.TestContratoRepositorio.test_registrar_e_listar_preservam_ordem_e_tipo) ... ok
+test_entrega_resultados_e_libera_a_fonte (test_persistencia_e_integracao.TestProcessadorAssincrono.test_entrega_resultados_e_libera_a_fonte) ... ok
+test_falha_de_captura_vira_mensagem_para_o_usuario (test_persistencia_e_integracao.TestProcessadorAssincrono.test_falha_de_captura_vira_mensagem_para_o_usuario) ... Falha no processamento em segundo plano
+Traceback (most recent call last):
+  File "/home/claude/proj/integracao/processador_assincrono.py", line 44, in run
+    capturador = self._criar_capturador()
+  File "/home/claude/proj/testes/test_persistencia_e_integracao.py", line 89, in capturador_com_defeito
+    raise RuntimeError("Não foi possível abrir a fonte de vídeo: 0")
+RuntimeError: Não foi possível abrir a fonte de vídeo: 0
+ok
+test_fps (test_validacao.TestMetricas.test_fps) ... ok
+test_remocao_real_nao_detectada_e_contada_como_perdida (test_validacao.TestMetricas.test_remocao_real_nao_detectada_e_contada_como_perdida) ... ok
+test_sem_falsos_alertas_atende_ca04 (test_validacao.TestMetricas.test_sem_falsos_alertas_atende_ca04) ... ok
+test_um_falso_alerta_em_vinte_oclusoes_e_cinco_por_cento (test_validacao.TestMetricas.test_um_falso_alerta_em_vinte_oclusoes_e_cinco_por_cento) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 0.092s
+
+OK

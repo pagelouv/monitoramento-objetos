@@ -1,0 +1,5 @@
+[
+  {"id": "mon-01", "nome": "Monitor", "x": 0.20, "y": 0.30},
+  {"id": "teclado-01", "nome": "Teclado", "x": 0.45, "y": 0.75},
+  {"id": "mouse-01", "nome": "Mouse", "x": 0.60, "y": 0.70}
+]
